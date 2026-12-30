@@ -3,12 +3,11 @@ import random
 import allure
 from faker import Faker
 from selenium.webdriver.remote.webdriver import WebDriver
-from selenium.webdriver.support.wait import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
 
+from locators.order_page_locators import *
 from pages.base_page import BasePage
 from src.constants import BASE_URL, YA_URL
-from locators.order_page_locators import *
 
 
 class OrderPage(BasePage):

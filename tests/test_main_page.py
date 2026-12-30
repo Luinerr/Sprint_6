@@ -2,8 +2,9 @@ import allure
 import pytest
 from selenium.webdriver.remote.webdriver import WebDriver
 
-from src.data.data_main_page import DATA_QUESTION_ANSWER_LOCATORS
 from pages.main_page import MainPage
+from src.data.data_main_page import DATA_QUESTION_ANSWER_LOCATORS
+
 
 class TestMainPage:
 

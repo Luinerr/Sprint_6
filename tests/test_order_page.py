@@ -2,9 +2,10 @@ import allure
 import pytest
 from selenium.webdriver.remote.webdriver import WebDriver
 
-from src.data.data_order_page import DATA_ORDER
 from pages.main_page import MainPage
 from pages.order_page import OrderPage
+from src.data.data_order_page import DATA_ORDER
+
 
 class TestOrderPage:
 

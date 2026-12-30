@@ -1,11 +1,9 @@
 import allure
-
 from selenium.webdriver.remote.webdriver import WebDriver
-from selenium.webdriver.support.wait import WebDriverWait
-from selenium.webdriver.support import expected_conditions as EC
 
 from locators.main_page_locators import BUTTON_CREATE_ORDER_UP
 from pages.base_page import BasePage
+
 
 class MainPage(BasePage):
 

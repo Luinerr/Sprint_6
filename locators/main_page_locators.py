@@ -1,6 +1,5 @@
 from selenium.webdriver.common.by import By
 
-
 QUESTIONS_LOCATOR = (By.XPATH, "//div[@class='accordion']")
 
 QUESTION_PRICE_BUTTON_LOCATOR = (By.XPATH, "//div[@class='accordion__button' and text()='Сколько это стоит? И как оплатить?']")

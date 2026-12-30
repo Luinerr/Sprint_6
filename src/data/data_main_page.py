@@ -1,6 +1,5 @@
 from locators.main_page_locators import *
 
-
 DATA_QUESTION_ANSWER_LOCATORS = [
     ('о стоимости', QUESTION_PRICE_BUTTON_LOCATOR, ANSWER_PRICE_LOCATOR, 'Сутки — 400 рублей. Оплата курьеру — наличными или картой.'),
     ('о нескольких самокатах' ,QUESTION_SEVERAL_ORDERS_BUTTON_LOCATOR, ANSWER_SEVERAL_ORDERS_LOCATOR, 'Пока что у нас так: один заказ — один самокат. Если хотите покататься с друзьями, можете просто сделать несколько заказов — один за другим.'),
