@@ -59,7 +59,7 @@ class OrderPage(BasePage):
         self.choose_date()
         self.choose_duration(duration)
         self.choose_color(color)
-        self.click(BUTTON_CREATE_ORDER_LOCATOR)
+        self.click(BUTTON_CREATE_ORDER_SECOND_PAGE_LOCATOR)
         self.click(BUTTON_YES_ORDER_LOCATOR)
 
     @allure.step('Переходим на страницу заказа из модального окна')

@@ -5,7 +5,7 @@ INPUT_SECOND_NAME_LOCATOR = (By.XPATH, "//input[@placeholder='* Фамилия']
 INPUT_ADDRESS_LOCATOR = (By.XPATH, "//input[@placeholder='* Адрес: куда привезти заказ']")
 INPUT_PHONE_NUMBER_LOCATOR = (By.XPATH, "//input[@placeholder='* Телефон: на него позвонит курьер']")
 BUTTON_NEXT_LOCATOR = (By.XPATH, "//button[text()='Далее']")
-BUTTON_CREATE_ORDER_LOCATOR = (By.XPATH, "//button[contains(@class, 'Button_Middle') and text()='Заказать']")
+BUTTON_CREATE_ORDER_SECOND_PAGE_LOCATOR = (By.XPATH, "//div[contains(@class, 'Order_Buttons')]/button[contains(@class, 'Button_Middle') and text()='Заказать']")
 BUTTON_YES_ORDER_LOCATOR = (By.XPATH, "//button[text()='Да']")
 BUTTON_SHOW_ORDER_LOCATOR = (By.XPATH, "//button[text()='Посмотреть статус']")
 COOKIE_BUTTON_LOCATOR = (By.ID, 'rcc-confirm-button')

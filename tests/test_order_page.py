@@ -12,12 +12,12 @@ class TestOrderPage:
     driver: WebDriver
 
     
-    @allure.title('Создание заказа')
-    @pytest.mark.parametrize('color, duration', DATA_ORDER)
-    def test_create_order(self, driver, color, duration):
+    @allure.title('Проверка созданий заказов')
+    @pytest.mark.parametrize('color, duration, button', DATA_ORDER)
+    def test_create_order_upstairs(self, driver, color, duration, button):
 
         main_page = MainPage(driver)
-        main_page.click_button_order()
+        main_page.click_button_order(button)
 
         order_page = OrderPage(driver)
         order_page.create_order(color, duration)

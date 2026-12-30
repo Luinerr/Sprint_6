@@ -1,7 +1,6 @@
 import allure
 from selenium.webdriver.remote.webdriver import WebDriver
 
-from locators.main_page_locators import BUTTON_CREATE_ORDER_UP
 from pages.base_page import BasePage
 
 
@@ -19,8 +18,9 @@ class MainPage(BasePage):
         self.click(question_locator)
 
     @allure.step('Открыть форму заказа')
-    def click_button_order(self):
-        self.click(BUTTON_CREATE_ORDER_UP)
+    def click_button_order(self, button_locator):
+        self.scroll_to_element(button_locator)
+        self.click(button_locator)
 
     @allure.step('Получаем текст вопроса')
     def get_question_text(self, question_locator):
