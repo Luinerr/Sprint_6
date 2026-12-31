@@ -1,0 +1,8 @@
+from locators.main_page_locators import *
+
+DATA_ORDER = [
+    ['black', 1, BUTTON_CREATE_ORDER_LOCATOR_UPSTAIRS],
+    ['black', 7, BUTTON_CREATE_ORDER_LOCATOR_UPSTAIRS],
+    ['grey', 4, BUTTON_CREATE_ORDER_LOCATOR_UPSTAIRS],
+    ['grey', 3, BUTTON_CREATE_ORDER_LOCATOR_DOWNSTAIRS]
+]
