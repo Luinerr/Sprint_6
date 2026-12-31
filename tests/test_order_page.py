@@ -25,5 +25,5 @@ class TestOrderPage:
         order_page.check_modal_created_order_is_visible()
         order_page.open_order()
         order_page.check_scooter_logo()
-        order_page.go_back()
+        order_page.return_to_prev_page()
         order_page.check_yandex_logo()

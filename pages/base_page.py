@@ -29,3 +29,15 @@ class BasePage:
 
     def enter_text(self, locator, data):
         self.wait.until(EC.visibility_of_element_located(locator)).send_keys(data)
+
+    def switch_to_window(self, tab):
+        self.driver.switch_to.window(tab)
+
+    def url_to_be(self, url):
+        return self.wait.until(EC.url_to_be(url))
+    
+    def get_window_handles(self):
+        return self.driver.window_handles
+
+    def go_back(self):
+        self.driver.back()
